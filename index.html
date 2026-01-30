@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejes Articuladores - Juego</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Relaciona la situación con su eje articulador</h1>
+<p class="hint">Toca un eje y luego toca la imagen correcta</p>
+
+<div class="game-container">
+
+  <div class="images">
+
+    <div class="dropzone" data-answer="Artes y experiencias estéticas">
+      <img src="images/6.jpg">
+    </div>
+    
+    <div class="dropzone" data-answer="Pensamiento crítico">
+      <img src="images/4.jpg">
+    </div>
+
+    <div class="dropzone" data-answer="Lectura y escritura">
+      <img src="images/7.jpg">
+    </div>
+
+    <div class="dropzone" data-answer="Interculturalidad crítica">
+      <img src="images/2.jpg">
+    </div>
+
+    <div class="dropzone" data-answer="Inclusión">
+      <img src="images/1.jpg">
+    </div>
+
+    <div class="dropzone" data-answer="Igualdad de género">
+      <img src="images/3.jpg">
+    </div>
+        
+    <div class="dropzone" data-answer="Vida saludable">
+      <img src="images/5.jpg">
+    </div>
+
+   
+
+   
+  </div>
+
+  <div class="labels">
+      <div class="label" data-name="Vida saludable">Vida saludable</div>
+      <div class="label" data-name="Igualdad de género">Igualdad de género</div>
+      <div class="label" data-name="Inclusión">Inclusión</div>
+      <div class="label" data-name="Artes y experiencias estéticas">Artes y experiencias estéticas</div>
+      <div class="label" data-name="Lectura y escritura">Lectura y escritura</div>
+      <div class="label" data-name="Interculturalidad crítica">Interculturalidad crítica</div>
+      <div class="label" data-name="Pensamiento crítico">Pensamiento crítico</div>
+    </div>
+
+</div>
+ 
+<button id="check">Revisar</button>
+<p id="result"></p>
+
+<button id="reset">Reiniciar</button>
+
+<button id="creditsBtn">Créditos</button>
+
+<div id="creditsModal" class="modal">
+  <div class="modal-content">
+    
+    <h2><strong>Proyecto:</strong> Ejes Articuladores</h2>
+    <p><strong>Equipo 3</strong></p>
+    <ul>
+      <li>Agustín González</li>
+      <li>Manuel López</li>
+      <li>Miguel Genis</li>
+    </ul>
+    <p>Apoyo tecnológico: <strong>ChatGPT, Git, GitHub, Google Gemini</strong></p>
+    <button id="closeCredits">Cerrar</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
